@@ -1,0 +1,36 @@
+.navbar {
+  background-color: #fff3e0;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #e65100;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.5rem;
+
+    a {
+      color: #3e2723;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+
+      &:hover {
+        color: #e65100;
+      }
+
+      &.active {
+        color: #e65100;
+        border-bottom: 2px solid #e65100;
+      }
+    }
+  }
+}

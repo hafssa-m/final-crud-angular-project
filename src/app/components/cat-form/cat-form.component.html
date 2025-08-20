@@ -1,0 +1,25 @@
+<div class="cat-form">
+  <h2 class="title">{{ isEditMode ? 'Update Cat' : 'Add a New Cat' }}</h2>
+  <form (ngSubmit)="saveCat()" class="form">
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input id="name" [(ngModel)]="cat.name" name="name" required placeholder="e.g., Whiskers">
+    </div>
+    <div class="form-group">
+      <label for="breed">Breed</label>
+      <input id="breed" [(ngModel)]="cat.breed" name="breed" required placeholder="e.g., Persian">
+    </div>
+    <div class="form-group">
+      <label for="age">Age (years)</label>
+      <input id="age" type="number" [(ngModel)]="cat.age" name="age" required placeholder="e.g., 3">
+    </div>
+    <div class="form-group">
+      <label for="color">Color</label>
+      <input id="color" [(ngModel)]="cat.color" name="color" required placeholder="e.g., Orange">
+    </div>
+    <div class="actions">
+      <button type="submit" class="btn btn-save">Save</button>
+      <button type="button" (click)="cancel()" class="btn btn-cancel">Cancel</button>
+    </div>
+  </form>
+</div>

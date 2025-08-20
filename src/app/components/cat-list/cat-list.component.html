@@ -1,0 +1,18 @@
+<div class="cat-list">
+  <h2 class="title">Our Pawsome Cats</h2>
+  <div class="grid">
+    <div *ngFor="let cat of cats" class="cat-card">
+      <h3 class="cat-name">{{ cat.name }}</h3>
+      <p><strong>Breed:</strong> {{ cat.breed }}</p>
+      <p><strong>Age:</strong> {{ cat.age }} years</p>
+      <p><strong>Color:</strong> {{ cat.color }}</p>
+      <div class="actions">
+        <a [routerLink]="['/cats/edit', cat.id]" class="btn btn-edit">Edit</a>
+        <button (click)="deleteCat(cat.id)" class="btn btn-delete">Delete</button>
+      </div>
+    </div>
+  </div>
+  <div *ngIf="cats.length === 0" class="empty">
+    No cats yet! Add a furry friend to get started.
+  </div>
+</div>
